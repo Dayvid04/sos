@@ -11,6 +11,7 @@ sequelize.authenticate()
     app.listen(PORT, () => {
         console.log(`Server is running on http://localhost:${PORT}`);
         console.log(`Your database is running🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥`);
+        console.log(process.env.DB_USER);
     });
 })
 .catch((err) => {
