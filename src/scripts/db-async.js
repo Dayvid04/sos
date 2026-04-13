@@ -1,5 +1,5 @@
 import sequelize from "../config/db.js";
-import "../Database/models/index.js";
+import "../Database/index.js";
 import { createUserTable } from "../Database/migrations/user.js";
 import { seedUsers } from "../Database/seeds/users.js";
 

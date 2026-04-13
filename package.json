@@ -6,8 +6,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node index.js",
-    "db:sync": "node ./src/scripts/db-sync.js"
+    "dev": "nodemon index.js",
+    "db:sync": "node ./src/scripts/db-sync.js",
+    "db-async": "node src/scripts/db-async.js"
   },
   "keywords": [],
   "author": "",
@@ -16,8 +17,11 @@
     "bcrypt": "^6.0.0",
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
     "mysql2": "^3.20.0",
-    "nodemon": "^3.1.14",
     "sequelize": "^6.37.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
